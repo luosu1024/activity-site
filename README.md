@@ -11,7 +11,7 @@
 - 演示专题：<https://rongmei-activity.go.altare.global/events/2026-fusion/>
 - GitHub 仓库：<https://github.com/luosu1024/activity-site>
 
-当前部署在 Altare App Hosting（Free 方案，Singapore 区域），仓库 `main` 分支有推送即自动部署。
+当前部署在 Altare App Hosting（Free 方案，Los Angeles / 美国洛杉矶区域），仓库 `main` 分支有推送即自动部署。
 
 ## 目录结构
 
