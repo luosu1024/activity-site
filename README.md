@@ -78,6 +78,7 @@ python -m http.server 8080
 - 线上默认地址：`https://rongmei-activity.go.altare.global`。
 - 启动命令沿用 Altare 的 `serve` 根目录托管，但必须去掉 `-s` 参数，否则子目录页面会被回退到根 `index.html`。
 - 无需在仓库中配置任何密钥或账号信息。
+- 演示阶段两页均设置了 `noindex,nofollow`，`robots.txt` 也禁止抓取；正式内容上线时记得移除这些限制。
 
 ## 关于微信与正式发布
 
