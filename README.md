@@ -5,6 +5,14 @@
 > 当前线上内容是**演示站点**：首页「融媒活动站」+ 演示专题「2026 全媒体融合创新大会」。
 > 页面中的活动、日期、机构、嘉宾、媒体、成果与数据均为虚构示例，不代表任何真实活动。
 
+## 线上地址
+
+- 门户首页：<https://rongmei-activity.go.altare.global>
+- 演示专题：<https://rongmei-activity.go.altare.global/events/2026-fusion/>
+- GitHub 仓库：<https://github.com/luosu1024/activity-site>
+
+当前部署在 Altare App Hosting（Free 方案，Singapore 区域），仓库 `main` 分支有推送即自动部署。
+
 ## 目录结构
 
 ```text
@@ -67,6 +75,8 @@ python -m http.server 8080
 
 - 代码托管：GitHub `luosu1024/activity-site`（`main` 分支）。
 - 托管：Altare App Hosting → Static site，推送自动部署，HTTPS 地址由 Altare 提供。
+- 线上默认地址：`https://rongmei-activity.go.altare.global`。
+- 启动命令沿用 Altare 的 `serve` 根目录托管，但必须去掉 `-s` 参数，否则子目录页面会被回退到根 `index.html`。
 - 无需在仓库中配置任何密钥或账号信息。
 
 ## 关于微信与正式发布
